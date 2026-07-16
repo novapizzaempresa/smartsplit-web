@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "title": "SmartSplit",
+    "description": "Split expenses smarter. Groups, receipt OCR and Splitty AI — the premium way to share costs with friends.",
+    "keywords": "expense splitter, split bills, receipt scanner, group expenses, SmartSplit, Splitty AI"
+  },
+  "nav": {
+    "features": "Features",
+    "splitty": "Splitty AI",
+    "premium": "Premium",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "download": "Coming soon",
+    "language": "Language",
+    "support": "Support"
+  },
+  "hero": {
+    "title": "Split expenses smarter.",
+    "subtitle": "Groups, receipts and AI — without the spreadsheet chaos.",
+    "ctaPrimary": "Coming soon",
+    "ctaSecondary": "Learn more",
+    "badge": "Coming soon"
+  },
+  "why": {
+    "eyebrow": "Why SmartSplit",
+    "title": "Built for how friends actually share money.",
+    "subtitle": "Three ideas. Zero friction.",
+    "items": {
+      "groups": {
+        "title": "Split groups",
+        "description": "Trips, flatmates, dinners. Balances stay clear — who owes whom, always."
+      },
+      "scanner": {
+        "title": "Receipt scanner",
+        "description": "Point the camera. Products appear. The expense is ready in seconds."
+      },
+      "ai": {
+        "title": "AI assistant",
+        "description": "Ask Splitty in plain language. Log expenses. Settle up. Done."
+      }
+    }
+  },
+  "splitty": {
+    "eyebrow": "Splitty AI",
+    "title": "Intelligence that feels effortless.",
+    "subtitle": "Talk naturally. Splitty understands context, groups and balances — like Apple Intelligence, for shared money.",
+    "conversation": {
+      "user1": "Add pizza for €42, split with Ana and Leo",
+      "ai1": "Done. €14 each in Weekend Trip. Want me to remind Leo?",
+      "user2": "Who owes me the most?",
+      "ai2": "Ana — €36.50 across two groups."
+    },
+    "capabilities": {
+      "voice": "Speak or type",
+      "context": "Knows your groups",
+      "settle": "Suggests settlements"
+    }
+  },
+  "ocr": {
+    "eyebrow": "Receipt OCR",
+    "title": "From ticket to expense — automatically.",
+    "subtitle": "Scan once. SmartSplit reads products, totals and tax.",
+    "stages": {
+      "scan": "Scanning receipt",
+      "items": "Detecting items",
+      "expense": "Expense created"
+    },
+    "receipt": {
+      "merchant": "Café Nord",
+      "date": "Jul 14 · 21:08",
+      "items": [
+        { "name": "Espresso", "price": "2.40" },
+        { "name": "Croissant", "price": "3.80" },
+        { "name": "Avocado toast", "price": "9.50" },
+        { "name": "Orange juice", "price": "4.20" }
+      ],
+      "total": "19.90"
+    },
+    "expenseTitle": "Café Nord",
+    "expenseMeta": "4 items · Split equally"
+  },
+  "premium": {
+    "eyebrow": "Premium",
+    "title": "More room to breathe.",
+    "subtitle": "Unlimited scanning, deeper Splitty AI, insights and exports — designed for people who use SmartSplit every day.",
+    "cta": "Explore Premium",
+    "features": {
+      "ai": {
+        "title": "Unlimited Splitty AI",
+        "description": "Unlimited conversations with more context and smarter replies."
+      },
+      "ocr": {
+        "title": "Unlimited OCR",
+        "description": "Scan every receipt. No monthly cap."
+      },
+      "stats": {
+        "title": "Advanced statistics",
+        "description": "Charts, trends and comparisons that actually help."
+      },
+      "insights": {
+        "title": "Smart insights",
+        "description": "Patterns, savings and recurring spends — spotted for you."
+      }
+    }
+  },
+  "screenshots": {
+    "eyebrow": "Product",
+    "title": "Every screen, considered.",
+    "subtitle": "A calm interface for messy money moments.",
+    "items": {
+      "home": "Home",
+      "splash": "Splash",
+      "groups": "Groups",
+      "expense": "Expense",
+      "chat": "Splitty",
+      "balances": "Balances"
+    }
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "Three steps. That’s it.",
+    "steps": {
+      "one": {
+        "title": "Create a group",
+        "description": "Invite friends. Pick a trip, flat or night out."
+      },
+      "two": {
+        "title": "Add expenses",
+        "description": "Type, scan a receipt or ask Splitty."
+      },
+      "three": {
+        "title": "Settle up",
+        "description": "See who owes whom. Pay. Move on."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered.",
+    "items": [
+      {
+        "question": "When will SmartSplit launch?",
+        "answer": "We’re polishing the experience for App Store and Google Play. Tap Coming soon to join the waitlist — we’ll notify you first."
+      },
+      {
+        "question": "Is SmartSplit free?",
+        "answer": "Yes. The core experience is free. Premium unlocks unlimited OCR, deeper Splitty AI, advanced stats and more."
+      },
+      {
+        "question": "What is Splitty?",
+        "answer": "Splitty is SmartSplit’s AI assistant. Talk naturally to log expenses, check balances and settle groups — without digging through menus."
+      },
+      {
+        "question": "Does the receipt scanner work offline?",
+        "answer": "You can capture a receipt anytime. Processing may need a connection depending on the device and plan."
+      },
+      {
+        "question": "Which currencies are supported?",
+        "answer": "SmartSplit supports multiple currencies so international trips stay easy to track."
+      },
+      {
+        "question": "How is my data protected?",
+        "answer": "We take privacy seriously. Read our Privacy Policy for full details on what we collect and how we protect it."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Split expenses smarter.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "premium": "Premium",
+    "support": "Support",
+    "contact": "Contact",
+    "copyright": "© {year} SmartSplit. All rights reserved."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "We’re here to help — usually within one business day.",
+    "emailLabel": "Support email",
+    "supportLabel": "Help center",
+    "note": "Check the FAQ or email us. For privacy or legal requests, include enough detail so we can respond accurately.",
+    "supportCta": "Go to Support"
+  },
+  "support": {
+    "title": "Support",
+    "subtitle": "Quick answers to the most common questions. If you still need help, email us.",
+    "stillNeedHelp": "Still need help?",
+    "stillNeedHelpBody": "Email support@smartsplit.es and we’ll get back to you as soon as we can.",
+    "contactCta": "Contact page"
+  },
+  "premiumPage": {
+    "title": "SmartSplit Premium",
+    "subtitle": "The complete experience — without limits."
+  },
+  "legal": {
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms of Service",
+    "back": "Back to home"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "phoneMockup": "iPhone mockup showing SmartSplit",
+    "toggleTheme": "Toggle color theme"
+  },
+  "mock": {
+    "greeting": "Good evening",
+    "greetingAna": "Good morning, Ana 👋",
+    "allGood": "Everything is up to date.",
+    "groupsBalanced": "3 groups · balanced",
+    "youAreOwed": "You are owed",
+    "today": "+€12 today",
+    "balanceTotal": "+42.50 €",
+    "balanceMonth": "+12.30 € this month",
+    "owedToYou": "Owed to you",
+    "youOweLabel": "You owe",
+    "owedAmount": "28.40 €",
+    "oweAmount": "14.10 €",
+    "youOwe": "you owe €6.50",
+    "quickActions": "Quick actions",
+    "actionExpense": "New expense",
+    "actionScan": "Scan receipt",
+    "actionPay": "Log payment",
+    "actionSplitty": "Ask Splitty",
+    "recent": "Recent",
+    "activityDinner": "Dinner at home",
+    "activityDinnerMeta": "Yesterday · Flat 4B",
+    "activityUber": "Uber shared",
+    "activityUberMeta": "Mon · Weekend Trip",
+    "tabHome": "Home",
+    "tabGroups": "Groups",
+    "tabActivity": "Activity",
+    "tabProfile": "Profile",
+    "weekendTrip": "Weekend Trip",
+    "anaOwes": "Ana owes you",
+    "youOweLeo": "You owe Leo",
+    "dinnerClub": "Dinner Club",
+    "settled": "Settled",
+    "people": "4 people",
+    "expense": "Expense",
+    "splitEqually": "Split equally · 3 people",
+    "online": "Online",
+    "chatUser": "Add pizza €42 with Ana and Leo",
+    "chatAi": "Done — €14 each in Weekend Trip.",
+    "balances": "Balances",
+    "owesYou": "owes you €24.00"
+  }
+}

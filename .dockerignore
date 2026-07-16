@@ -1,0 +1,10 @@
+# SmartSplit Web — Coolify / Docker
+node_modules
+.next
+.git
+.gitignore
+*.md
+.env*
+Dockerfile*
+docker-compose*
+.dockerignore
