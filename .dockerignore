@@ -3,8 +3,9 @@ node_modules
 .next
 .git
 .gitignore
-*.md
+README.md
+CLAUDE.md
+AGENTS.md
 .env*
-Dockerfile*
 docker-compose*
 .dockerignore
