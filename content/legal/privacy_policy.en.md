@@ -246,7 +246,7 @@ To exercise these rights, please contact us at:
 
 # 10. Account Deletion
 
-You may request the deletion of your account directly from within the application.
+You may request the deletion of your account from within the application or from the public [Delete account](https://smartsplit.es/eliminar-cuenta) page.
 
 Deleting your account will initiate the removal of your personal data, except where we are legally required to retain certain information or where retention is necessary to resolve disputes.
 

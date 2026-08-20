@@ -9,6 +9,7 @@ const paths = [
   "/premium",
   "/contact",
   "/support",
+  "/eliminar-cuenta",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

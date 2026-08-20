@@ -248,7 +248,7 @@ Puedes ejercer estos derechos escribiendo a:
 
 # 10. Eliminación de la cuenta
 
-Puedes solicitar la eliminación de tu cuenta desde la propia aplicación.
+Puedes solicitar la eliminación de tu cuenta desde la propia aplicación o desde la página pública [Eliminar cuenta](https://smartsplit.es/eliminar-cuenta).
 
 La eliminación de la cuenta implicará el inicio del proceso de eliminación de los datos asociados, salvo aquellos que deban conservarse por obligación legal o para resolver posibles reclamaciones.
 

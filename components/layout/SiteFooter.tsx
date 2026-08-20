@@ -12,6 +12,11 @@ export function SiteFooter() {
     { href: "/terms" as const, label: t("terms"), id: "terms" },
     { href: "/support" as const, label: t("support"), id: "support" },
     { href: "/contact" as const, label: t("contact"), id: "contact" },
+    {
+      href: "/eliminar-cuenta" as const,
+      label: t("deleteAccount"),
+      id: "deleteAccount",
+    },
     { href: "/premium" as const, label: t("premium"), id: "premium" },
   ];
 
